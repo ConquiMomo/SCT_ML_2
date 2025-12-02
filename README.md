@@ -1,4 +1,3 @@
-Here’s a polished and complete README section for your Task 02 repo. I’ve extended the How to Run instructions, added Dependencies, and included a Results & Insights section so it looks professional and reproducible 👇
 
 SCT_ML_2 — Task 02: K-Means Clustering
 📌 Project Overview
